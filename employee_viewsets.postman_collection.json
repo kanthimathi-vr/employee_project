@@ -1,0 +1,183 @@
+{
+	"info": {
+		"_postman_id": "f3854937-f99a-42fa-b738-07f3c32ecdf1",
+		"name": "employee_viewsets",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47072926",
+		"_collection_link": "https://technical-geoscientist-7371182-1274000.postman.co/workspace/miniprojects~7707f463-ed01-4672-9366-7cd407ba1916/collection/47072926-f3854937-f99a-42fa-b738-07f3c32ecdf1?action=share&source=collection_link&creator=47072926"
+	},
+	"item": [
+		{
+			"name": "create department",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"IT\",\r\n  \"location\": \"Chennai\",\r\n  \"head\": null\r\n}"
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/departments/",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"departments",
+						""
+					],
+					"query": [
+						{
+							"key": "",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "list departments",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"IT\",\r\n  \"location\": \"Chennai\",\r\n  \"head\": null\r\n}"
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/departments/",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"departments",
+						""
+					],
+					"query": [
+						{
+							"key": "",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create empolyees",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"first_name\": \"mathi\",\r\n  \"last_name\": \"VR\",\r\n  \"email\": \"mathi@gmail.com\",\r\n  \"department\": 1\r\n}"
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/employees/",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"employees",
+						""
+					],
+					"query": [
+						{
+							"key": "",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "list employees",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/employees/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"employees",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "filter emp by dept",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/employees/?department=1",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"employees",
+						""
+					],
+					"query": [
+						{
+							"key": "department",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "http://127.0.0.1:8000",
+			"type": "default"
+		}
+	]
+}
